@@ -6,11 +6,13 @@ Add these to every video prompt.
 1. Make the START image first, then count the nuts. Regenerate until the counts are right.
 2. Make the END image by editing the start image so the moved nut is already seated in its new place.
 3. Animate with "Frames to video", using both the start and the end image.
+   - Don't use a one-prompt text-to-video: it duplicated the moved nut (an extra copy stayed on the old bolt).
 4. After generating, check the first and last frames, then add text in editing (not in Gemini).
 
 ## Bolts
 - All 4 bolts are exactly the same height.
 - Each bolt's thread is exactly the height of 4 stacked nuts, no taller.
+- Veo ignores "height of 4 nuts". Describe the shape instead: "SHORT and STUBBY: on bolts 1 and 2, only a small tip of thread, about one nut tall, sticks out above the 3 stacked nuts."
 - Bolts are in a straight row, front-facing, evenly spaced, on round chrome bases.
 
 ## Nuts
