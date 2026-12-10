@@ -24,6 +24,8 @@ Add these to every video prompt.
 ## The move
 - Exactly ONE nut moves, in ONE move, between neighbouring bolts.
 - Make it a deliberately wrong move, to drive comments.
+- No tweezers or tools: thin tools make the nut fly to them like a magnet. Pick it up with the fingers.
+- Write the grab in beats: the hand goes DOWN to the base first, thumb and index finger close around the nut, THEN it lifts. Add: "A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. Realistic physics."
 - She grips the nut with her fingertips, slides it UP the thread and off the top, carries it over, then drops it so it slides DOWN the thread and lands directly on the nuts below with no gap.
 - No nut disappears, appears, floats, slides on its own or changes color.
 - Every other nut stays frozen.
