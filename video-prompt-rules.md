@@ -24,6 +24,8 @@ Add these to every video prompt.
 ## The move
 - Exactly ONE nut moves, in ONE move, between neighbouring bolts.
 - Make it a deliberately wrong move, to drive comments.
+- One hand only: the left hand rests flat on the table and the nut never changes hands (the goblin video had the nut doubled in both hands).
+- The nut leaves the bolt only by sliding straight UP off the top. Never sideways through the bolt.
 - No tweezers or tools: thin tools make the nut fly to them like a magnet. Pick it up with the fingers.
 - Write the grab in beats: the hand goes DOWN to the base first, thumb and index finger close around the nut, THEN it lifts. Add: "A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. Realistic physics."
 - She grips the nut with her fingertips, slides it UP the thread and off the top, carries it over, then drops it so it slides DOWN the thread and lands directly on the nuts below with no gap.
@@ -64,7 +66,7 @@ Photorealistic 9:16 vertical video, 10 seconds. Locked static camera, no zoom, n
 
 SCENE: [PLACE], softly blurred background. [CHARACTER]. They stand or sit behind [TABLE]. Their hands are empty, with no tools.
 
-BOLTS: On the [TABLE], in a straight row, front-facing and evenly spaced, are exactly 4 identical silver steel bolts on round chrome bases. All 4 bolts are exactly the same height. Each bolt is SHORT and STUBBY: on bolts 1 and 2, only a small tip of thread, about one nut tall, sticks out above the 3 stacked nuts. Bolts 3 and 4 are exactly the same short height.
+BOLTS: On the [TABLE], in a straight row, front-facing and evenly spaced, are exactly 4 identical silver steel bolts on round chrome bases. All 4 bolts are exactly the same height. Each bolt is SHORT and STUBBY: on bolts 1 and 2, only a small tip of thread, about one nut tall, sticks out above the 3 stacked nuts. Bolts 3 and 4 are exactly the same short height. The tops of all 4 bolts are at exactly the same level, forming one straight horizontal line.
 All nuts rest at the BOTTOM of their bolt by gravity, directly on the base, stacked tightly with no gaps.
 
 START STATE (total 8 nuts: 4 [COLOR A], 4 [COLOR B]):
@@ -91,7 +93,7 @@ Each nut is a thick, chunky, solid-color glossy hexagon with a center hole and b
 
 7–10s: [REACTION]. Bolt 3 stays empty. Hold the pose.
 
-STRICT RULES: realistic physics. A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. Exactly ONE nut moves, in ONE move. The moved nut LEAVES bolt 3; no copy stays behind. No nut disappears, appears, duplicates, floats, slides on its own or changes color. All bolts stay the same short height. No glow, no morphing.
+STRICT RULES: realistic physics. A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. They use ONLY their right hand for the whole move. Their left hand stays resting flat on the table the entire time and never touches the nut. The nut never changes hands. The nut comes off bolt 3 ONLY by sliding straight UP along the thread and off the very top of the bolt. It never passes through the bolt and never comes off sideways. The tops of all 4 bolts are at exactly the same level, forming one straight horizontal line. Exactly ONE nut moves, in ONE move. The moved nut LEAVES bolt 3; no copy stays behind. No nut disappears, appears, duplicates, floats, slides on its own or changes color. All bolts stay the same short height. No glow, no morphing.
 ```
 
 ## Example that worked: surgeon
