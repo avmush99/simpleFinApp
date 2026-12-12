@@ -109,3 +109,10 @@ STRICT RULES: realistic physics. A nut only moves while fingers are physically h
 - dark emerald green #00A651 + yellow #FFD400
 - hot pink #FF1F8E + yellow #FFD400
 - orange #FF7A00 + purple #7B2CBF (not tested yet)
+
+## End card (added in editing, 3 sec)
+- Freeze the last frame, then darken and blur it.
+- Show the "NUTiX" logo with a regular lowercase orange "i", NO bolt. Never use the bolt logo in YouTube videos.
+- Text: "Think you're smarter?" then "PROVE IT" in big yellow letters.
+- Official "GET IT ON Google Play" badge.
+- Soft chime sound.
