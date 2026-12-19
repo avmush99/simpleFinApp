@@ -24,7 +24,8 @@ Add these to every video prompt.
 ## The move
 - Exactly ONE nut moves, in ONE move, between neighbouring bolts.
 - Make it a deliberately wrong move, to drive comments.
-- One hand only: the left hand rests flat on the table and the nut never changes hands (the goblin video had the nut doubled in both hands).
+- One hand only: the other hand rests flat on the table and the nut never changes hands (the goblin video had the nut doubled in both hands).
+- Describe hands by SCREEN SIDE, not "her right hand". The character faces the camera, so her right hand is on the LEFT of the frame. Bolt 3 is on the right of the frame, so the moving hand must be the one on the RIGHT side of the frame (her LEFT hand). Otherwise Veo grabs with the nearer hand and then swaps hands mid-air, which duplicated the nut (flight attendant video).
 - The nut leaves the bolt only by sliding straight UP off the top. Never sideways through the bolt.
 - No tweezers or tools: thin tools make the nut fly to them like a magnet. Pick it up with the fingers.
 - Write the grab in beats: the hand goes DOWN to the base first, thumb and index finger close around the nut, THEN it lifts. Add: "A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. Realistic physics."
@@ -85,7 +86,7 @@ Each nut is a thick, chunky, solid-color glossy hexagon with a center hole and b
 
 0–4s: [THINKING ACTION]. Their eyes move slowly from bolt 3 to bolt 2 to bolt 1 and back. Then they give one small determined nod. All nuts stay completely still.
 
-4–5s: They slowly lower their right hand all the way down to the BASE of bolt 3. Their thumb and index finger touch the [COLOR A] nut and close firmly around its sides. The nut does not move until their fingers are gripping it.
+4–5s: They slowly lower the hand on the RIGHT side of the frame (their left hand, the one nearest bolt 3) all the way down to the BASE of bolt 3. Their thumb and index finger touch the [COLOR A] nut and close firmly around its sides. The nut does not move until their fingers are gripping it.
 
 5–6s: Holding the nut tightly between thumb and index finger, they slowly raise their hand. The nut slides up the thread together with their fingers, always in contact, and comes off the top of the bolt. Bolt 3 is now completely EMPTY.
 
@@ -93,7 +94,7 @@ Each nut is a thick, chunky, solid-color glossy hexagon with a center hole and b
 
 7–10s: [REACTION]. Bolt 3 stays empty. Hold the pose.
 
-STRICT RULES: realistic physics. A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. They use ONLY their right hand for the whole move. Their left hand stays resting flat on the table the entire time and never touches the nut. The nut never changes hands. The nut comes off bolt 3 ONLY by sliding straight UP along the thread and off the very top of the bolt. It never passes through the bolt and never comes off sideways. The tops of all 4 bolts are at exactly the same level, forming one straight horizontal line. Exactly ONE nut moves, in ONE move. The moved nut LEAVES bolt 3; no copy stays behind. No nut disappears, appears, duplicates, floats, slides on its own or changes color. All bolts stay the same short height. No glow, no morphing.
+STRICT RULES: realistic physics. A nut only moves while fingers are physically holding it: no levitation, no magnetism, no nut flying or jumping to the hand. They use ONLY the hand on the RIGHT side of the frame (their left hand) for the whole move. The hand on the LEFT side of the frame stays resting flat on the far left corner of the table the entire time, far from the bolts, and never moves or touches any nut. The nut is never in two hands, and the resting hand is always empty. The nut never changes hands. The nut comes off bolt 3 ONLY by sliding straight UP along the thread and off the very top of the bolt. It never passes through the bolt and never comes off sideways. The tops of all 4 bolts are at exactly the same level, forming one straight horizontal line. Exactly ONE nut moves, in ONE move. The moved nut LEAVES bolt 3; no copy stays behind. No nut disappears, appears, duplicates, floats, slides on its own or changes color. All bolts stay the same short height. No glow, no morphing.
 ```
 
 ## Example that worked: surgeon
